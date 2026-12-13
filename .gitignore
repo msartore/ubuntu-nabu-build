@@ -1,0 +1,18 @@
+# build inputs and products (see build-ubuntu.sh)
+upstream/
+downloads/
+work/
+out/
+*.zip
+
+# Ubuntu Touch port build (docs/UBUNTU-TOUCH.md)
+release/dist/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# python bytecode
+__pycache__/
+*.pyc
